@@ -1,11 +1,11 @@
 # Office 模板提示词 Skills
 
-四个可单独安装的 Codex Skills，用于从现有办公模板批量生成「做同款」预置提示词。按组件交给 Codex 一个模板或一批模板文件，每份模板得到一段可以直接交给用户的提示词。
+四个可单独安装的 Codex Skills，用于从现有办公模板批量生成「做同款」预置提示词。按组件交给 Codex 一个模板或一批模板文件，每份模板得到一条可以直接交给用户的提示词。
 
 | 组件 | Skill | 重点 |
 | --- | --- | --- |
 | 演示 | [presentation-template-prompt](skills/presentation-template-prompt/SKILL.md) | 页面顺序、关键页面、版式和图表 |
-| 表格 | [spreadsheet-template-prompt](skills/spreadsheet-template-prompt/SKILL.md) | 工作表、字段、公式和汇总逻辑 |
+| 表格 | [spreadsheet-template-prompt](skills/spreadsheet-template-prompt/SKILL.md) | 固定任务句、样式约束和可编辑字段 |
 | 文字 | [word-template-prompt](skills/word-template-prompt/SKILL.md) | 章节、标题、关键表格和语气 |
 | PDF | [pdf-template-prompt](skills/pdf-template-prompt/SKILL.md) | 固定版面填充、样式复用和分页 |
 
@@ -31,9 +31,9 @@ skills/pdf-template-prompt
 用 $spreadsheet-template-prompt 读取这批表格模板，为每个模板生成一条「做同款」预置提示词。
 ```
 
-上传一个模板时，直接得到一段可复制的提示词。批量处理时，每个模板各一段，按上传顺序用空行分隔。
+每个模板得到一条可复制的提示词，批量处理时按上传顺序返回。表格提示词固定为三段，依次为任务句、简短的样式约束和可编辑字段。
 
-四个 Skill 都先从附件提取模板名称、所需材料和关键结构，再在提示词正文里用单反引号标出少量可直接替换的值。例如「学校班级为 `XX小学三年级（2）班`，学生人数为 `40人`」。缺少可用示例时，值写成 `填写具体字段名` 的形式。批量名单、图表数据等仍可通过附件或粘贴提供。
+提示词用单反引号标出可以直接修改的值，如「学校班级为 `XX小学三年级（2）班`，学生人数为 `40人`」。缺少可用示例时，值写成「填写」加字段名，如 `填写月份`。
 
 手动试跑时，上传同类模板，再把对应 `SKILL.md` 标题下的正文粘贴到会话。生成的预置提示词适用于「做同款」时能读取所选模板文件的流程。
 
