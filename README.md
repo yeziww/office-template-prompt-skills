@@ -4,10 +4,10 @@
 
 | 组件 | Skill | 重点 |
 | --- | --- | --- |
-| 演示 | [presentation-template-prompt](skills/presentation-template-prompt/SKILL.md) | 页面顺序、关键页面、版式和图表 |
-| 表格 | [spreadsheet-template-prompt](skills/spreadsheet-template-prompt/SKILL.md) | 固定任务句、样式约束和可编辑字段 |
-| 文字 | [word-template-prompt](skills/word-template-prompt/SKILL.md) | 章节、标题、关键表格和语气 |
-| PDF | [pdf-template-prompt](skills/pdf-template-prompt/SKILL.md) | 固定版面填充、样式复用和分页 |
+| 演示 | [presentation-template-prompt](skills/presentation-template-prompt/SKILL.md) | 页面布局、标题样式和配色 |
+| 表格 | [spreadsheet-template-prompt](skills/spreadsheet-template-prompt/SKILL.md) | 表格布局、表头样式和配色 |
+| 文字 | [word-template-prompt](skills/word-template-prompt/SKILL.md) | 页面版式、标题层级和段落样式 |
+| PDF | [pdf-template-prompt](skills/pdf-template-prompt/SKILL.md) | 页面尺寸、版面布局和字体样式 |
 
 ## 安装
 
@@ -31,7 +31,7 @@ skills/pdf-template-prompt
 用 $spreadsheet-template-prompt 读取这批表格模板，为每个模板生成一条「做同款」预置提示词。
 ```
 
-每个模板得到一条可复制的提示词，批量处理时按上传顺序返回。表格提示词固定为三段，依次为任务句、简短的样式约束和可编辑字段。
+每个模板得到一条可复制的提示词，批量处理时按上传顺序返回。四个组件的提示词均固定为三段，依次为任务句、简短的样式约束和可编辑字段。
 
 提示词用单反引号标出可以直接修改的值，如「学校班级为 `XX小学三年级（2）班`，学生人数为 `40人`」。缺少可用示例时，值写成「填写」加字段名，如 `填写月份`。
 
